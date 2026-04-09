@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruits Detector AI</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="page">
+        <div class="card">
+            <div class="card__header">
+                <div class="card__icon">🍓</div>
+                <h1 class="card__title">Fruit Detector</h1>
+                <p class="card__subtitle">Upload an image to identify the fruit</p>
+            </div>
+
+            <label class="upload" for="fileName" id="uploadLabel">
+                <div class="upload__icon">📁</div>
+                <span class="upload__text">Choose an image</span>
+                <span class="upload__hint">JPG, PNG, WEBP supported</span>
+                <input type="file" name="file" id="fileName" accept="image/*" class="upload__input">
+            </label>
+
+            <div class="preview" id="preview">
+                <img id="previewImg" class="preview__img" src="" alt="Selected fruit">
+            </div>
+
+            <div class="result" id="resultBox">
+                <span class="result__label">Detected fruit</span>
+                <span class="result__value" id="fruitType">—</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="credits">
+        <span>© Camila Grilletti 2026 • </span>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+
+    <script src="/index.js" type="module"></script>
+</body>
+</html>
